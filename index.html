@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr Beans Coffee Co | 5550 Lawrence Ave E</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --espresso: #1A0F0D;
+            --cream: #FDFBF7;
+            --copper: #D4A373;
+            --mocha: #3D2B1F;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--cream); color: var(--espresso); }
+        .font-display { font-family: 'Playfair Display', serif; }
+        .bg-espresso { background-color: var(--espresso); }
+        .text-copper { color: var(--copper); }
+        .bg-copper { background-color: var(--copper); }
+        .menu-gradient { background: linear-gradient(to bottom, #ffffff, #FDFBF7); }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(26,15,13,0.8), rgba(26,15,13,0.4)); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 bg-espresso/95 backdrop-blur-md text-white py-4 px-6 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-display font-bold tracking-tight">Mr Beans <span class="text-copper">Coffee Co.</span></div>
+            <div class="hidden md:flex items-center space-x-10 text-xs uppercase tracking-[0.2em] font-semibold">
+                <a href="#menu" class="hover:text-copper transition">The Menu</a>
+                <a href="#location" class="hover:text-copper transition">Find Us</a>
+                <a href="tel:4162849222" class="bg-copper text-white px-6 py-2 rounded-full hover:bg-opacity-90 transition">Order Ahead</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=2000" alt="Coffee Pour" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="relative z-10 px-6 max-w-4xl">
+            <span class="text-copper uppercase tracking-[0.4em] text-sm font-bold mb-4 block">Est. Scarborough, ON</span>
+            <h1 class="font-display text-6xl md:text-8xl text-white mb-6 leading-tight">Your Daily <span class="italic">Ritual</span></h1>
+            <p class="text-white/80 text-lg md:text-xl mb-10 font-light max-w-2xl mx-auto leading-relaxed">
+                Premium ethically sourced beans, artisanal pastries, and the warmest vibes in West Rouge.
+            </p>
+            <div class="flex flex-col md:flex-row gap-5 justify-center items-center">
+                <a href="#menu" class="bg-copper text-white px-12 py-4 rounded-full font-bold text-sm uppercase tracking-widest hover:scale-105 transition shadow-2xl">View the Menu</a>
+                <a href="#location" class="text-white border-b border-copper py-2 font-semibold hover:text-copper transition">5550 Lawrence Ave E</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="font-display text-5xl mb-4">On the Counter</h2>
+                <p class="text-gray-500 uppercase tracking-widest text-sm">Freshly prepared every day</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-x-20 gap-y-16">
+                
+                <div>
+                    <h3 class="font-display text-3xl mb-8 flex items-center"><span class="bg-copper h-px w-8 mr-4"></span>Coffee & Tea</h3>
+                    <div class="space-y-6">
+                        <div class="group">
+                            <div class="flex justify-between items-end mb-1">
+                                <span class="text-lg font-bold uppercase tracking-tight">Fresh Brewed Coffee</span>
+                                <span class="text-copper font-bold">$1.60 — $2.10</span>
+                            </div>
+                            <p class="text-sm text-gray-500 italic">Colombia, Decaf, French Vanilla, Hazelnut, Creamy Irish, African Queen Gold, French Caramel, Maple Cream</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between items-end mb-1">
+                                <span class="text-lg font-bold uppercase tracking-tight">Specialty Tea</span>
+                                <span class="text-copper font-bold">$1.75</span>
+                            </div>
+                            <p class="text-sm text-gray-500 italic">Orange Pekoe, English Breakfast, Earl Grey, Green, Chamomile, Chai, Lemon, Decaf</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between items-end">
+                                <span class="text-lg font-bold uppercase tracking-tight">Cafe Latte / Cappuccino</span>
+                                <span class="text-copper font-bold">$3.15 — $4.45</span>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between items-end">
+                                <span class="text-lg font-bold uppercase tracking-tight">Mochaccino / Cafe Chocolatto</span>
+                                <span class="text-copper font-bold">$3.60 — $4.75</span>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between items-end">
+                                <span class="text-lg font-bold uppercase tracking-tight">Espresso (Single/Double)</span>
+                                <span class="text-copper font-bold">$1.95 / $2.25</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="font-display text-3xl mb-8 mt-16 flex items-center"><span class="bg-copper h-px w-8 mr-4"></span>Breakfast All Day</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-bold uppercase text-sm">Breakfast Wrap</span>
+                            <span class="text-copper font-bold">$4.99</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-bold uppercase text-sm">Western Sandwich</span>
+                            <span class="text-copper font-bold">$4.25</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-bold uppercase text-sm">B.L.T. Sandwich</span>
+                            <span class="text-copper font-bold">$4.50</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-bold uppercase text-sm">Stack of Pancakes</span>
+                            <span class="text-copper font-bold">$5.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-display text-3xl mb-8 flex items-center"><span class="bg-copper h-px w-8 mr-4"></span>Grilled Paninis</h3>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 space-y-4 mb-12">
+                        <p class="text-copper font-bold text-center text-xl mb-4">$5.99 Each</p>
+                        <div class="grid grid-cols-2 gap-4 text-sm font-semibold uppercase tracking-wider text-gray-600">
+                            <div>• Chicken Breast</div>
+                            <div>• Turkey</div>
+                            <div>• Black Forest Ham</div>
+                            <div>• Vegetarian</div>
+                            <div>• Bacon Cheese Tomato</div>
+                            <div>• Tuna</div>
+                        </div>
+                    </div>
+
+                    <h3 class="font-display text-3xl mb-8 flex items-center"><span class="bg-copper h-px w-8 mr-4"></span>Lunch Wraps & Salads</h3>
+                    <div class="space-y-6">
+                        <div class="group">
+                            <div class="flex justify-between items-end mb-1">
+                                <span class="text-lg font-bold uppercase tracking-tight">Fresh Wraps</span>
+                                <span class="text-copper font-bold">$5.75</span>
+                            </div>
+                            <p class="text-sm text-gray-500">Chicken Caesar, Mediterranean, Chicken Garden, Vegetarian</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between items-end mb-1">
+                                <span class="text-lg font-bold uppercase tracking-tight">Salad Plates</span>
+                                <span class="text-copper font-bold">$4.99 — $6.99</span>
+                            </div>
+                            <p class="text-sm text-gray-500 italic">Mediterranean, Caesar, Greek, Garden, Egg/Tuna/Salmon Salad</p>
+                        </div>
+                        <div class="group text-espresso/60 text-sm">
+                            <p>Daily Homemade Soup: $2.50 (S) / $3.25 (M) / $4.45 (L)</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-display text-3xl mb-8 mt-16 flex items-center"><span class="bg-copper h-px w-8 mr-4"></span>Bakery & Snacks</h3>
+                    <div class="grid grid-cols-2 gap-x-8 gap-y-4">
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Beef Patty</span> <span class="font-bold">$1.50</span></div>
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Samosas</span> <span class="font-bold">$1.60</span></div>
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Muffins</span> <span class="font-bold">$1.35</span></div>
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Croissants</span> <span class="font-bold">$1.30</span></div>
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Brownies</span> <span class="font-bold">$2.75</span></div>
+                        <div class="flex justify-between text-sm border-b border-gray-100 pb-1"><span>Date Squares</span> <span class="font-bold">$2.75</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="bg-espresso text-white py-24 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-display text-5xl mb-8">Visit Mr Beans</h2>
+                <div class="space-y-8">
+                    <div>
+                        <p class="text-copper uppercase tracking-widest text-xs font-bold mb-2">Our Location</p>
+                        <p class="text-2xl font-light">5550 Lawrence Ave E<br>Scarborough, ON M1C 3B2</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-copper uppercase tracking-widest text-xs font-bold mb-2">Weekday</p>
+                            <p>7:00 AM — 6:00 PM</p>
+                        </div>
+                        <div>
+                            <p class="text-copper uppercase tracking-widest text-xs font-bold mb-2">Weekend</p>
+                            <p>8:00 AM — 5:00 PM</p>
+                        </div>
+                    </div>
+                    <a href="tel:4162849222" class="inline-block text-3xl font-display border-b-2 border-copper pb-2 hover:text-copper transition italic">
+                        +1 416-284-9222
+                    </a>
+                </div>
+            </div>
+            <div class="h-[400px] rounded-3xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl border border-white/10">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    src="https://www.google.com/maps?q=5550%20Lawrence%20Ave%20E%20Scarborough%20ON%20M1C%203B2&output=embed">
+                </iframe>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between text-gray-500 text-xs uppercase tracking-widest">
+            <p>© 2024 Mr Beans Coffee Co.</p>
+            <p>Scarborough's Favorite Morning Ritual</p>
+        </div>
+    </section>
+
+</body>
+</html>
